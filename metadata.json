@@ -1,0 +1,6 @@
+{
+  "name": "Airsoft Scope Trainer",
+  "description": "Tactical airsoft scope training app featuring CameraX live optics, 2D/AR target simulation, FFP/SFP reticles, digital zeroing turrets, BB ballistics holdover, anti-cant gyroscope level, stadiametric rangefinder, shot timer, sway tracker, and ScopeCam video recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

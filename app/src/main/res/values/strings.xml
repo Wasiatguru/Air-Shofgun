@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Airsoft Scope Trainer</string>
+    <string name="cd_scope_reticle">Optical scope reticle overlay</string>
+    <string name="cd_anti_cant_level">Anti-cant gyroscope level indicator</string>
+    <string name="cd_compass_tape">Digital aiming compass heading</string>
+    <string name="cd_zoom_preset">Select scope magnification</string>
+    <string name="cd_turret_up">Turret elevation up click</string>
+    <string name="cd_turret_down">Turret elevation down click</string>
+    <string name="cd_turret_left">Turret windage left click</string>
+    <string name="cd_turret_right">Turret windage right click</string>
+    <string name="cd_reset_zero">Reset digital zeroing turrets</string>
+    <string name="cd_toggle_hud">Toggle clean view HUD</string>
+    <string name="cd_record_scopecam">Toggle ScopeCam video recording</string>
+    <string name="cd_shot_timer">Toggle shot timer drill</string>
+    <string name="cd_dry_fire">Fire simulated BB shot</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_loadout">Add new airsoft loadout profile</string>
+    <string name="cd_delete_loadout">Delete loadout profile</string>
+    <string name="cd_edit_loadout">Edit loadout profile</string>
+    <string name="camera_permission_rationale">Camera access is required for Live Scope Camera and ScopeCam video recording. You can still use 2D Target Simulation without camera permission.</string>
+    <string name="audio_permission_rationale">Microphone access enables acoustic Shot Timer detection and ScopeCam audio recording.</string>
+    <string name="scopecam_saved">ScopeCam video saved to Gallery (Movies/AirsoftScopeTrainer)</string>
+</resources>
